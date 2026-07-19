@@ -1,0 +1,7 @@
+# APM-02 Deployment History
+
+> Auto-updated by GitHub Actions after every deployment cycle.
+
+| # | **📅 Date (IST)** | **🌿 Snapshot Branch** | **🔀 APM-02 PR** | Main PR | Initiated By | Merge Time (IST) | Status |
+|---|---|---|---|---|---|---|---|
+| 1 | **Sun, Jul 19 2026** | **`snapshot/main-260719-2203`** | **N/A** | N/A | Daxesh-Asint |  | ❌ Failed |
