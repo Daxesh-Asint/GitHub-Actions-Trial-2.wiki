@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "id": 1,
+    "date": "Fri, Aug 14 2026",
+    "snapshot": "snapshot/main-260814-1509",
+    "apm02_pr": "N/A",
+    "main_pr": "N/A",
+    "initiated_by": "github-actions",
+    "merge_time": "N/A",
+    "status": "⏳ Waiting",
+    "merged_apm02": "-",
+    "merged_main": "-",
+    "cycle_completed": "-"
+  }
+]
