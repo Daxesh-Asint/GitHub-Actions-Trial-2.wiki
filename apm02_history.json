@@ -1,5 +1,18 @@
 [
   {
+    "id": 4,
+    "date": "Aug 20, 2026",
+    "snapshot": "snapshot/main-260820-1118",
+    "apm02_pr": "N/A",
+    "main_pr": "207",
+    "initiated_by": "N/A",
+    "merge_time": "N/A",
+    "status": "✅ Success",
+    "merged_apm02": "-",
+    "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
+    "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
+  },
+  {
     "id": 3,
     "date": "Aug 20, 2026",
     "snapshot": "snapshot/main-260814-1702",
