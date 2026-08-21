@@ -12,3 +12,4 @@
 | 3 | Aug 20, 2026 | `snapshot/main-260814-1702` | N/A | [#203](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/203) | N/A | N/A | ✅ Success | - | <span style="color:green;font-weight:bold">Yes</span> | <span style="color:green;font-weight:bold">Yes</span> |
 | 2 | Aug 14, 2026 | `snapshot/main-260814-1524` | N/A | [#199](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/199) | N/A | N/A | ❌ Blocked (Main) | - | <span style="color:red;font-weight:bold">No</span> | <span style="color:red;font-weight:bold">No</span> |
 | 1 | Fri, Aug 14 2026 | `snapshot/main-260814-1509` | N/A | N/A | github-actions | N/A | ⏳ Waiting | - | - | - |
+| 9 | **15:34 IST** | **`snapshot/main-260821-1445`** | **[#PR #218](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/PR #218)** | [#217](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/217) | Daxesh-Asint | 15:34 IST | ❌ Failed |
