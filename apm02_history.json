@@ -7,10 +7,10 @@
     "main_pr": "245",
     "initiated_by": "Daxesh-Asint",
     "merge_time": "N/A",
-    "status": "❌ Blocked (Main)",
+    "status": "✅ Success",
     "merged_apm02": "-",
-    "merged_main": "<span style=\"color:red;font-weight:bold\">No</span>",
-    "cycle_completed": "<span style=\"color:red;font-weight:bold\">No</span>"
+    "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
+    "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
   },
   {
     "id": 19,
