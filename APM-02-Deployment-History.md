@@ -4,7 +4,7 @@
 
 | # | 📅 Date (IST) | 🌿 Snapshot Branch | 🔀 APM-02 PR | Main PR | Initiated By | Merge Time (IST) | Status | Merged APM-02? | Merged Main? | Completed? |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 9 | Sat, Aug 22 2026 | `snapshot/main-260822-1457` | N/A | N/A | Daxesh-Asint | N/A | ⏳ Waiting | - | - | - |
+| 9 | Sat, Aug 22 2026 | `snapshot/main-260822-1457` | N/A | [#220](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/220) | Daxesh-Asint | N/A | ✅ Success | - | <span style="color:green;font-weight:bold">Yes</span> | <span style="color:green;font-weight:bold">Yes</span> |
 | 8 | Fri, Aug 21 2026 | `snapshot/main-260821-1445` | N/A | N/A | Daxesh-Asint | N/A | ⏳ Waiting | - | - | - |
 | 7 | Fri, Aug 21 2026 | `snapshot/main-260821-1356` | N/A | N/A | Daxesh-Asint | N/A | ⏳ Waiting | - | - | - |
 | 6 | Thu, Aug 20 2026 | `snapshot/main-260820-2334` | N/A | N/A | Daxesh-Asint | N/A | ⏳ Waiting | - | - | - |
