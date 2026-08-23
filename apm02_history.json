@@ -8,7 +8,7 @@
     "initiated_by": "Daxesh-Asint",
     "merge_time": "15:08 IST",
     "status": "✅ Success",
-    "merged_apm02": "<span style=\"color:red;font-weight:bold\">No</span>",
+    "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
   },
