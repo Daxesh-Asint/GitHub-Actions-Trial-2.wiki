@@ -4,13 +4,13 @@
     "date": "Sun, Aug 23 2026",
     "snapshot": "snapshot/main-260823-1910",
     "apm02_pr": "293",
-    "main_pr": "N/A",
+    "main_pr": "292",
     "initiated_by": "Daxesh-Asint",
     "merge_time": "19:14 IST",
-    "status": "🚀 Deploying",
+    "status": "❌ Blocked (Main)",
     "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
-    "merged_main": "-",
-    "cycle_completed": "-"
+    "merged_main": "<span style=\"color:red;font-weight:bold\">No</span>",
+    "cycle_completed": "<span style=\"color:red;font-weight:bold\">No</span>"
   },
   {
     "id": 33,
