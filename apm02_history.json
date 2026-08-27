@@ -1,5 +1,18 @@
 [
   {
+    "id": 50,
+    "date": "Fri, Aug 28 2026",
+    "snapshot": "snapshot/main-260828-0122",
+    "apm02_pr": "N/A",
+    "main_pr": "N/A",
+    "initiated_by": "Daxesh-Asint",
+    "merge_time": "N/A",
+    "status": "⏳ Waiting",
+    "merged_apm02": "-",
+    "merged_main": "-",
+    "cycle_completed": "-"
+  },
+  {
     "id": 49,
     "date": "Mon, Aug 24 2026",
     "snapshot": "snapshot/main-260824-1540",
