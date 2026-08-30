@@ -4,6 +4,7 @@
 
 | # | 📅 Date (IST) | 🌿 Snapshot Branch | APM02<br>PR | Main PR | snapshot merged into APM-02? | snapshot merged into main? | Completed? | Status |
 |---|---|---|---|---|---|---|---|---|
+| 60 | Sun,<br>Aug&nbsp;30&nbsp;2026 | `snapshot/main-260830-2035` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
 | 59 | Sun,<br>Aug&nbsp;30&nbsp;2026 | `snapshot/main-260830-1514` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
 | 58 | Sun,<br>Aug&nbsp;30&nbsp;2026 | `snapshot/main-260830-0100` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
 | 57 | Sun,<br>Aug&nbsp;30&nbsp;2026 | `snapshot/main-260830-0027` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
