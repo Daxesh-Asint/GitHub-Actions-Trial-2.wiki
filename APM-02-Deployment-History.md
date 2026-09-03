@@ -4,7 +4,7 @@
 
 | # | 📅 Date (IST) | 🌿 Snapshot Branch | APM02<br>PR | Main PR | snapshot merged into APM-02? | snapshot merged into main? | Completed? | Status |
 |---|---|---|---|---|---|---|---|---|
-| 72 | Thu,<br>Sep&nbsp;03&nbsp;2026 | `snapshot/main-260903-2223` | [#907](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/907) | N/A | <span style="color:green;font-weight:bold">Yes</span> | - | - | 🚀&nbsp;Deploying |
+| 72 | Thu,<br>Sep&nbsp;03&nbsp;2026 | `snapshot/main-260903-2223` | [#907](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/907) | [#906](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/906) | <span style="color:green;font-weight:bold">Yes</span> | <span style="color:red;font-weight:bold">No</span> | <span style="color:red;font-weight:bold">No</span> | ❌&nbsp;Blocked<br>(Main) |
 | 71 | Sep&nbsp;3,<br>2026 | `` | N/A | N/A | <span style="color:red;font-weight:bold">No</span> | - | - | ⚠️&nbsp;Blocked<br>(APM-02) |
 | 70 | Thu,<br>Sep&nbsp;03&nbsp;2026 | `snapshot/main-260903-2217` | N/A | N/A | <span style="color:red;font-weight:bold">No</span> | - | - | ⚠️&nbsp;Blocked<br>(APM-02) |
 | 69 | Thu,<br>Sep&nbsp;03&nbsp;2026 | `snapshot/main-260903-2211` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
