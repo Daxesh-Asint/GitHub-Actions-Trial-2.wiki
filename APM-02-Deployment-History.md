@@ -4,7 +4,7 @@
 
 | # | 📅 Date (IST) | 🌿 Snapshot Branch | APM02<br>PR | Main PR | snapshot merged into APM-02? | snapshot merged into main? | Completed? | Status |
 |---|---|---|---|---|---|---|---|---|
-| 87 | Sat,<br>Sep&nbsp;05&nbsp;2026 | `snapshot/main-260905-1924` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
+| 87 | Sat,<br>Sep&nbsp;05&nbsp;2026 | `snapshot/main-260905-1924` | [#939](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/939) | N/A | <span style="color:green;font-weight:bold">Yes</span> | - | - | 🚀&nbsp;Deploying |
 | 86 | Sat,<br>Sep&nbsp;05&nbsp;2026 | `snapshot/main-260905-1915` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
 | 85 | Sat,<br>Sep&nbsp;05&nbsp;2026 | `snapshot/main-260905-1855` | [#934](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/934) | N/A | <span style="color:green;font-weight:bold">Yes</span> | - | - | 🚀&nbsp;Deploying |
 | 84 | Sat,<br>Sep&nbsp;05&nbsp;2026 | `snapshot/main-260905-1807` | [#927](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/927) | [#926](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/926) | <span style="color:green;font-weight:bold">Yes</span> | <span style="color:green;font-weight:bold">Yes</span> | <span style="color:green;font-weight:bold">Yes</span> | ✅&nbsp;Success |
