@@ -1,5 +1,19 @@
 [
   {
+    "id": 2,
+    "date": "Sat, Sep 19, 2026",
+    "time": "09:48 PM IST",
+    "environment": "General",
+    "pr_number": "1044",
+    "commit_id": "N/A",
+    "source_branch": "dev",
+    "target_branch": "tenant/asint-ais-02",
+    "actor": "Daxesh-Prajapati",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
+    "sap_status": "⏳ Pending",
+    "status": "🚀 Deploying"
+  },
+  {
     "id": 1,
     "date": "Sat, Sep 19, 2026",
     "time": "09:25 PM IST",
