@@ -1,16 +1,30 @@
 [
   {
+    "id": 2,
+    "date": "Sun, Sep 20, 2026",
+    "time": "06:18 PM IST",
+    "environment": "Indorama QA 233",
+    "pr_number": "1052",
+    "commit_id": "df40794",
+    "source_branch": "test/indorama-conflict-source",
+    "target_branch": "tenant/indorama-qa-233",
+    "actor": "Daxesh-Prajapati",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+  },
+  {
     "id": 1,
     "date": "Sun, Sep 20, 2026",
-    "time": "05:57 PM IST",
+    "time": "06:03 PM IST",
     "environment": "Indorama QA 233",
     "pr_number": "1051",
-    "commit_id": "N/A",
+    "commit_id": "c490364",
     "source_branch": "main",
     "target_branch": "tenant/indorama-qa-233",
     "actor": "Daxesh-Asint",
-    "merge_status": "<span style=\"color:#cb2431;font-weight:bold;\">❌ Failed</span>",
-    "sap_status": "⏳ Pending",
-    "status": "❌ Merge Failed"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   }
 ]

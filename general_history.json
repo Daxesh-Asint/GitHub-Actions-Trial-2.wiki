@@ -9,9 +9,9 @@
     "source_branch": "test/indorama-conflict-source",
     "target_branch": "tenant/indorama-qa-233",
     "actor": "Daxesh-Prajapati",
-    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
-    "sap_status": "⏳ Pending",
-    "status": "🚀 Deploying"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   },
   {
     "id": 4,
@@ -23,9 +23,9 @@
     "source_branch": "main",
     "target_branch": "tenant/indorama-qa-233",
     "actor": "Daxesh-Asint",
-    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
-    "sap_status": "⏳ Pending",
-    "status": "🚀 Deploying"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   },
   {
     "id": 3,
@@ -37,9 +37,9 @@
     "source_branch": "dev",
     "target_branch": "tenant/asint-ais-02",
     "actor": "Daxesh-Prajapati",
-    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
-    "sap_status": "⏳ Pending",
-    "status": "🚀 Deploying"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   },
   {
     "id": 2,
@@ -51,9 +51,9 @@
     "source_branch": "dev",
     "target_branch": "tenant/asint-ais-02",
     "actor": "Daxesh-Prajapati",
-    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
-    "sap_status": "⏳ Pending",
-    "status": "🚀 Deploying"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   },
   {
     "id": 1,
@@ -65,8 +65,8 @@
     "source_branch": "dev",
     "target_branch": "tenant/asint-ais-02",
     "actor": "Daxesh-Prajapati",
-    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Yes (Approved)</span>",
-    "sap_status": "⏳ Pending",
-    "status": "🚀 Deploying"
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   }
 ]
