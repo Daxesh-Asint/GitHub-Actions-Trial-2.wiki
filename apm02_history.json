@@ -1,19 +1,5 @@
 [
   {
-    "id": 114,
-    "date": "Mon, Sep 21, 2026",
-    "time": "01:59 PM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "eee3e9c",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
-    "status": "<nobr>❌&nbsp;SAP&nbsp;Build&nbsp;Failed</nobr>"
-  },
-  {
     "id": 113,
     "date": "Mon, Sep 21 2026",
     "snapshot": "snapshot/main-260921-1311",
@@ -40,34 +26,6 @@
     "cycle_completed": "-"
   },
   {
-    "id": 111,
-    "date": "Mon, Sep 21, 2026",
-    "time": "12:46 PM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "0fe6163",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
-    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
-  },
-  {
-    "id": 110,
-    "date": "Mon, Sep 21, 2026",
-    "time": "12:41 PM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "6f4ece8",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
-    "status": "<nobr>❌&nbsp;SAP&nbsp;Build&nbsp;Failed</nobr>"
-  },
-  {
     "id": 109,
     "date": "Mon, Sep 21 2026",
     "snapshot": "snapshot/main-260921-1235",
@@ -79,34 +37,6 @@
     "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
-  },
-  {
-    "id": 108,
-    "date": "Mon, Sep 21, 2026",
-    "time": "10:41 AM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "0095c85",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
-    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
-  },
-  {
-    "id": 107,
-    "date": "Mon, Sep 21, 2026",
-    "time": "08:38 AM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "739e66d",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
-    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
   },
   {
     "id": 106,
@@ -122,20 +52,6 @@
     "cycle_completed": "-"
   },
   {
-    "id": 105,
-    "date": "Sun, Sep 20, 2026",
-    "time": "11:16 AM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "4f8195f",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Success</span>",
-    "status": "✅ Succeeded"
-  },
-  {
     "id": 104,
     "date": "Sun, Sep 20 2026",
     "snapshot": "snapshot/main-260920-1113",
@@ -149,20 +65,6 @@
     "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
   },
   {
-    "id": 103,
-    "date": "Sun, Sep 20, 2026",
-    "time": "11:04 AM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "1506174",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Success</span>",
-    "status": "✅ Succeeded"
-  },
-  {
     "id": 102,
     "date": "Sun, Sep 20 2026",
     "snapshot": "snapshot/main-260920-1059",
@@ -174,20 +76,6 @@
     "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
-  },
-  {
-    "id": 101,
-    "date": "Sun, Sep 20, 2026",
-    "time": "10:57 AM IST",
-    "environment": "APM 02",
-    "pr_number": "N/A",
-    "commit_id": "10b8d93",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\">✅ Success</span>",
-    "status": "✅ Succeeded"
   },
   {
     "id": 100,
@@ -565,19 +453,6 @@
     "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "merged_main": "<span style=\"color:red;font-weight:bold\">No</span>",
     "cycle_completed": "<span style=\"color:red;font-weight:bold\">No</span>"
-  },
-  {
-    "id": 71,
-    "date": "Sep 3, 2026",
-    "snapshot": "",
-    "apm02_pr": "N/A",
-    "main_pr": "N/A",
-    "initiated_by": "N/A",
-    "merge_time": "N/A",
-    "status": "⚠️ Blocked (APM-02)",
-    "merged_apm02": "<span style=\"color:red;font-weight:bold\">No</span>",
-    "merged_main": "-",
-    "cycle_completed": "-"
   },
   {
     "id": 70,
