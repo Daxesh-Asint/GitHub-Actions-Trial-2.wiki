@@ -24,8 +24,8 @@
     "target_branch": "tenant/vmos-dev",
     "actor": "Daxesh-Asint",
     "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Resolved)</nobr></span>",
-    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
-    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
+    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
   },
   {
     "id": 2,
