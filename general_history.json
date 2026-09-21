@@ -5,13 +5,13 @@
     "time": "09:26 PM IST",
     "environment": "AIS 02",
     "pr_number": "1060",
-    "commit_id": "N/A",
+    "commit_id": "db99154",
     "source_branch": "dev",
     "target_branch": "tenant/asint-ais-02",
     "actor": "Daxesh-Asint",
-    "merge_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Awaiting&nbsp;Approval</nobr></span>",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
     "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
-    "status": "<nobr>🟡&nbsp;Awaiting&nbsp;Review</nobr>"
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
   },
   {
     "id": 27,
