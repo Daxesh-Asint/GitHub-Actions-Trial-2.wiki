@@ -1,5 +1,19 @@
 [
   {
+    "id": 7,
+    "date": "Mon, Sep 21, 2026",
+    "time": "08:24 PM IST",
+    "environment": "VMOS",
+    "pr_number": "1059",
+    "commit_id": "fec5ea6",
+    "source_branch": "main",
+    "target_branch": "tenant/vmos-dev",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+  },
+  {
     "id": 6,
     "date": "Mon, Sep 21, 2026",
     "time": "08:17 PM IST",
