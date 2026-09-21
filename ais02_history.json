@@ -1,5 +1,19 @@
 [
   {
+    "id": 10,
+    "date": "Mon, Sep 21, 2026",
+    "time": "09:26 PM IST",
+    "environment": "AIS 02",
+    "pr_number": "1060",
+    "commit_id": "N/A",
+    "source_branch": "dev",
+    "target_branch": "tenant/asint-ais-02",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Awaiting&nbsp;Approval</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🟡&nbsp;Awaiting&nbsp;Review</nobr>"
+  },
+  {
     "id": 9,
     "date": "Mon, Sep 21, 2026",
     "time": "07:42 PM IST",
