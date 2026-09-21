@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "Mon, Sep 21, 2026",
+    "time": "01:50 PM IST",
+    "environment": "ST",
+    "pr_number": "N/A",
+    "commit_id": "0c9154a",
+    "source_branch": "dev",
+    "target_branch": "tenant",
+    "actor": "github-actions[bot]",
+    "merge_status": "Merged",
+    "sap_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Running</nobr></span>",
+    "status": "<nobr>🚀&nbsp;In&nbsp;Progress</nobr>"
+  }
+]
