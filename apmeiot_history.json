@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "Tue, Sep 22, 2026",
+    "time": "02:02 PM IST",
+    "environment": "APM EIOT",
+    "pr_number": "1062",
+    "commit_id": "ddfb836",
+    "source_branch": "main",
+    "target_branch": "apm-eiot-temp-copy",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+  }
+]
