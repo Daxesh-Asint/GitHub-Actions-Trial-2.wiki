@@ -1,0 +1,7 @@
+# APM 02 DC Deployment History
+
+> Auto-updated by GitHub Actions after every deployment cycle.
+
+| # | 📅 Date (IST) | 🌿 Snapshot Branch | APM 02 DC<br>PR | Main PR | snapshot merged into APM 02 DC? | snapshot merged into main? | Completed? | Status |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Tue,<br>Sep&nbsp;22&nbsp;2026 | `snapshot/main-dc-260922-2221` | N/A | N/A | - | - | - | ⏳&nbsp;Waiting |
