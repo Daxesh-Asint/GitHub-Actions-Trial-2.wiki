@@ -444,8 +444,8 @@
     "target_branch": "tenant/indorama-qa-233",
     "actor": "Daxesh-Prajapati",
     "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
-    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
-    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+    "sap_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Running</nobr></span>",
+    "status": "<nobr>🚀&nbsp;In&nbsp;Progress</nobr>"
   },
   {
     "id": 4,
