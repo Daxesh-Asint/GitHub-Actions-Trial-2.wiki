@@ -24,8 +24,8 @@
     "target_branch": "tenant/asint-ais-02",
     "actor": "Daxesh-Asint",
     "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
-    "sap_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Running</nobr></span>",
-    "status": "<nobr>🚀&nbsp;In&nbsp;Progress</nobr>"
+    "sap_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
+    "status": "<nobr>❌&nbsp;SAP&nbsp;Build&nbsp;Failed</nobr>"
   },
   {
     "id": 9,
