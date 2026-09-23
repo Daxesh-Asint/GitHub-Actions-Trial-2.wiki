@@ -1,5 +1,19 @@
 [
   {
+    "id": 2,
+    "date": "Wed, Sep 23, 2026",
+    "time": "10:03 PM IST",
+    "environment": "Indorama QA 233 DC",
+    "pr_number": "1082",
+    "commit_id": "600775f",
+    "source_branch": "main-dc",
+    "target_branch": "tenant/indorama-qa-233-dc",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>❌&nbsp;Merge&nbsp;Failed</nobr>"
+  },
+  {
     "id": 1,
     "date": "Wed, Sep 23, 2026",
     "time": "08:41 PM IST",
