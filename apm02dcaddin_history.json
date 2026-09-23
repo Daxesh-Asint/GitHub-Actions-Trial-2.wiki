@@ -1,5 +1,18 @@
 [
   {
+    "id": 2,
+    "date": "Wed, Sep 23 2026",
+    "snapshot": "snapshot/main-dc-addin-260923-1611",
+    "apm02_pr": "N/A",
+    "main_pr": "N/A",
+    "initiated_by": "Daxesh-Asint",
+    "merge_time": "N/A",
+    "status": "⏳ Waiting",
+    "merged_apm02": "-",
+    "merged_main": "-",
+    "cycle_completed": "-"
+  },
+  {
     "id": 1,
     "date": "Tue, Sep 22 2026",
     "snapshot": "snapshot/main-dc-addin-260922-2150",
