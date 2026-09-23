@@ -1,5 +1,19 @@
 [
   {
+    "id": 2,
+    "date": "Wed, Sep 23, 2026",
+    "time": "10:01 PM IST",
+    "environment": "AIS 02 DC AddIn",
+    "pr_number": "1081",
+    "commit_id": "f6cfc27",
+    "source_branch": "dev",
+    "target_branch": "tenant/asint-ais-02-dc-addin",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>❌&nbsp;Merge&nbsp;Failed</nobr>"
+  },
+  {
     "id": 1,
     "date": "Wed, Sep 23, 2026",
     "time": "08:37 PM IST",
