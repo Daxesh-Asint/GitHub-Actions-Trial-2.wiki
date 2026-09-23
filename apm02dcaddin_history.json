@@ -6,9 +6,9 @@
     "apm02_pr": "1076",
     "main_pr": "N/A",
     "initiated_by": "Daxesh-Asint",
-    "merge_time": "17:52 IST",
-    "status": "⚠️ Blocked (APM-02)",
-    "merged_apm02": "<span style=\"color:red;font-weight:bold\">No</span>",
+    "merge_time": "17:55 IST",
+    "status": "🚀 Deploying",
+    "merged_apm02": "<span style=\"color:green;font-weight:bold\">Yes</span>",
     "merged_main": "-",
     "cycle_completed": "-"
   },
