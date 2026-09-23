@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "date": "Wed, Sep 23, 2026",
+    "time": "10:11 PM IST",
+    "environment": "HSC PROD",
+    "pr_number": "1084",
+    "commit_id": "N/A",
+    "source_branch": "tenant/hemlock-non-prod",
+    "target_branch": "tenant/hemlock-prod",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Awaiting&nbsp;Approval</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🟡&nbsp;Awaiting&nbsp;Review</nobr>"
+  }
+]
