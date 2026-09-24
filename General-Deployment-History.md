@@ -4,6 +4,7 @@
 
 | # | 📅 Date (IST) | 🔀 Pull Request | 🏷️ Commit | 🌿 Source &rarr; Target | 👤 Initiator | 🔀 Merge Status | ⚙️ SAP CI/CD | 📊 Overall Status |
 |---|---|---|---|---|---|---|---|---|
+| 86 | Thu,<br>Sep&nbsp;24,&nbsp;2026 | [#1087](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/1087) | N/A | <nobr>`main-dc` &rarr;</nobr><br><nobr>`tenant/indorama-qa-233-dc`</nobr> | <nobr>Daxesh-Asint</nobr> | <span style="color:#d99b00;font-weight:bold;"><nobr>⏳&nbsp;Awaiting&nbsp;Approval</nobr></span> | <nobr>⏳&nbsp;Pending</nobr> | <nobr>🟡&nbsp;Awaiting&nbsp;Review</nobr> |
 | 85 | Thu,<br>Sep&nbsp;24,&nbsp;2026 | N/A | N/A | <nobr>`main-dc` &rarr;</nobr><br><nobr>`tenant/indorama-qa-233-dc`</nobr> | <nobr>Daxesh-Asint</nobr> | <span style="color:#2ea44f;font-weight:bold;"><nobr>✅&nbsp;Yes</nobr></span> | <nobr>⏳&nbsp;Pending</nobr> | <nobr>🚀&nbsp;Deploying</nobr> |
 | 84 | Thu,<br>Sep&nbsp;24,&nbsp;2026 | N/A | [`62da456`](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/commit/62da456) | <nobr>`dev` &rarr;</nobr><br><nobr>`tenant`</nobr> | <nobr>github-actions[bot]</nobr> | Merged | <span style="color:#d99b00;font-weight:bold;"><nobr>⏳&nbsp;Running</nobr></span> | <nobr>🚀&nbsp;In&nbsp;Progress</nobr> |
 | 83 | Thu,<br>Sep&nbsp;24,&nbsp;2026 | N/A | [`68c4ed6`](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/commit/68c4ed6) | <nobr>`dev` &rarr;</nobr><br><nobr>`tenant`</nobr> | <nobr>github-actions[bot]</nobr> | Merged | <span style="color:#d99b00;font-weight:bold;"><nobr>⏳&nbsp;Running</nobr></span> | <nobr>🚀&nbsp;In&nbsp;Progress</nobr> |
