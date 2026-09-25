@@ -10,8 +10,8 @@
     "target_branch": "tenant",
     "actor": "github-actions[bot]",
     "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Running</nobr></span>",
-    "status": "<nobr>🚀&nbsp;In&nbsp;Progress</nobr>"
+    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
+    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
   },
   {
     "id": 28,
