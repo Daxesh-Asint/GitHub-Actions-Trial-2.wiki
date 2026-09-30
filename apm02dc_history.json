@@ -1,17 +1,16 @@
 [
   {
     "id": 6,
-    "date": "Wed, Sep 23, 2026",
-    "time": "12:38 PM IST",
-    "environment": "APM 02 DC",
-    "pr_number": "N/A",
-    "commit_id": "862bf6b",
-    "source_branch": "dev",
-    "target_branch": "tenant",
-    "actor": "github-actions[bot]",
-    "merge_status": "Merged",
-    "sap_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Success</nobr></span>",
-    "status": "<nobr>✅&nbsp;Succeeded</nobr>"
+    "date": "Wed, Sep 30 2026",
+    "snapshot": "snapshot/main-dc-260930-1305",
+    "tenant_pr": "N/A",
+    "main_pr": "N/A",
+    "initiated_by": "Daxesh-Asint",
+    "merge_time": "N/A",
+    "status": "⏳ Waiting",
+    "merged_tenant": "-",
+    "merged_main": "-",
+    "cycle_completed": "-"
   },
   {
     "id": 5,
