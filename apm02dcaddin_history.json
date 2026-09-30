@@ -4,13 +4,13 @@
     "date": "Wed, Sep 30 2026",
     "snapshot": "snapshot/main-dc-addin-260930-1146",
     "tenant_pr": "1093",
-    "main_pr": "N/A",
+    "main_pr": "1092",
     "initiated_by": "Daxesh-Asint",
     "merge_time": "12:02 IST",
-    "status": "🚀 Deploying",
+    "status": "✅ Success",
     "merged_tenant": "<span style=\"color:green;font-weight:bold\">Yes</span>",
-    "merged_main": "-",
-    "cycle_completed": "-"
+    "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
+    "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
   },
   {
     "id": 7,
