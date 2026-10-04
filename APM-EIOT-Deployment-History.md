@@ -4,4 +4,5 @@
 
 | # | 📅 Date (IST) | 🔀 Pull Request | 🏷️ Commit | 🌿 Source &rarr; Target | 👤 Initiator | 🔀 Merge Status | ⚙️ SAP CI/CD | 📊 Overall Status |
 |---|---|---|---|---|---|---|---|---|
+| 2 | Sun,<br>Oct&nbsp;4,&nbsp;2026 | N/A | [`c1ee81d`](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/commit/c1ee81d) | <nobr>`dev` &rarr;</nobr><br><nobr>`tenant`</nobr> | <nobr>github-actions[bot]</nobr> | Merged | <span style="color:#d99b00;font-weight:bold;"><nobr>⏳&nbsp;Running</nobr></span> | <nobr>🚀&nbsp;In&nbsp;Progress</nobr> |
 | 1 | Tue,<br>Sep&nbsp;22,&nbsp;2026 | [#1062](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/pull/1062) | [`ddfb836`](https://github.com/Daxesh-Asint/GitHub-Actions-Trial-2/commit/ddfb836) | <nobr>`main` &rarr;</nobr><br><nobr>`apm-eiot-temp-copy`</nobr> | <nobr>Daxesh-Asint</nobr> | <span style="color:#2ea44f;font-weight:bold;"><nobr>✅&nbsp;Yes</nobr></span> | <nobr>⏳&nbsp;Pending</nobr> | <nobr>🚀&nbsp;Deploying</nobr> |
