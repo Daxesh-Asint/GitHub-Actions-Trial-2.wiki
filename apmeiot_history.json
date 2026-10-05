@@ -52,7 +52,7 @@
     "target_branch": "apm-eiot-temp-copy",
     "actor": "Daxesh-Asint",
     "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes</nobr></span>",
-    "sap_status": "<span style=\"color:#d99b00;font-weight:bold;\"><nobr>⏳&nbsp;Running</nobr></span>",
-    "status": "<nobr>🚀&nbsp;In&nbsp;Progress</nobr>"
+    "sap_status": "<span style=\"color:#cb2431;font-weight:bold;\"><nobr>❌&nbsp;Failed</nobr></span>",
+    "status": "<nobr>❌&nbsp;SAP&nbsp;Build&nbsp;Failed</nobr>"
   }
 ]
