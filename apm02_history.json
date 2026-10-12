@@ -1,5 +1,18 @@
 [
   {
+    "id": 117,
+    "date": "Oct 12, 2026",
+    "snapshot": "snapshot/main-test-retrigger",
+    "tenant_pr": "N/A",
+    "main_pr": "1100",
+    "initiated_by": "N/A",
+    "merge_time": "N/A",
+    "status": "✅ Success",
+    "merged_tenant": "-",
+    "merged_main": "<span style=\"color:green;font-weight:bold\">Yes</span>",
+    "cycle_completed": "<span style=\"color:green;font-weight:bold\">Yes</span>"
+  },
+  {
     "id": 116,
     "date": "Mon, Oct 05 2026",
     "snapshot": "snapshot/main-261005-1756",
