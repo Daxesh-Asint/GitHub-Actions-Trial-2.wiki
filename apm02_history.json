@@ -1,5 +1,18 @@
 [
   {
+    "id": 118,
+    "date": "Oct 14, 2026",
+    "snapshot": "snapshot/main-261014-2019",
+    "tenant_pr": "N/A",
+    "main_pr": "1103",
+    "initiated_by": "N/A",
+    "merge_time": "N/A",
+    "status": "❌ SAP Build Failed",
+    "merged_tenant": "-",
+    "merged_main": "<span style=\"color:red;font-weight:bold\">No</span>",
+    "cycle_completed": "<span style=\"color:red;font-weight:bold\">No</span>"
+  },
+  {
     "id": 117,
     "date": "Oct 12, 2026",
     "snapshot": "snapshot/main-test-retrigger",
