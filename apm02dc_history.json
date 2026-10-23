@@ -1,5 +1,18 @@
 [
   {
+    "id": 7,
+    "date": "Fri, Oct 23 2026",
+    "snapshot": "snapshot/main-dc-261023-1155",
+    "tenant_pr": "N/A",
+    "main_pr": "N/A",
+    "initiated_by": "Daxesh-Asint",
+    "merge_time": "N/A",
+    "status": "⏳ Waiting",
+    "merged_tenant": "-",
+    "merged_main": "-",
+    "cycle_completed": "-"
+  },
+  {
     "id": 6,
     "date": "Wed, Sep 30 2026",
     "snapshot": "snapshot/main-dc-260930-1305",
