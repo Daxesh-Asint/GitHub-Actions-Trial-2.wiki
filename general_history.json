@@ -1,5 +1,19 @@
 [
   {
+    "id": 182,
+    "date": "Mon, Nov 16, 2026",
+    "time": "12:07 PM IST",
+    "environment": "General",
+    "pr_number": "1121",
+    "commit_id": "9de31fd",
+    "source_branch": "feature/demo-replica-auto-rebase",
+    "target_branch": "tenant/st-env-exxon-replica",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+  },
+  {
     "id": 181,
     "date": "Mon, Nov 16, 2026",
     "time": "11:56 AM IST",
