@@ -1,5 +1,19 @@
 [
   {
+    "id": 194,
+    "date": "Tue, Nov 17, 2026",
+    "time": "02:23 PM IST",
+    "environment": "General",
+    "pr_number": "1132",
+    "commit_id": "369cea0",
+    "source_branch": "feature/tenant-st-env-exxon-replica/auto-merge-to-scheduler-pr",
+    "target_branch": "tenant/st-env-exxon-replica",
+    "actor": "Daxesh-Asint",
+    "merge_status": "<span style=\"color:#2ea44f;font-weight:bold;\"><nobr>✅&nbsp;Yes&nbsp;(Approved)</nobr></span>",
+    "sap_status": "<nobr>⏳&nbsp;Pending</nobr>",
+    "status": "<nobr>🚀&nbsp;Deploying</nobr>"
+  },
+  {
     "id": 193,
     "date": "Tue, Nov 17, 2026",
     "time": "11:24 AM IST",
